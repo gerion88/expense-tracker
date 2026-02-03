@@ -259,20 +259,6 @@ The application includes robust error handling:
 - **Missing Files**: Automatically creates data directory and files
 - **Transaction Not Found**: Clear error messages for missing records
 
-## 🚧 Future Improvements
-
-### Planned Features
-- [ ] Budget tracking and alerts
-- [ ] Recurring transactions
-- [ ] Data visualization (charts/graphs)
-- [ ] Multi-user support with authentication
-- [ ] Cloud sync capabilities
-- [ ] Mobile app companion
-- [ ] Import from bank statements (CSV/OFX)
-- [ ] Custom category creation
-- [ ] Tags for additional organization
-- [ ] Advanced analytics and trends
-
 ### Technical Enhancements
 - [ ] Database support (H2, SQLite, PostgreSQL)
 - [ ] REST API for external integrations
@@ -281,15 +267,6 @@ The application includes robust error handling:
 - [ ] Performance optimizations for large datasets
 - [ ] Scheduled reports via email
 
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ### Coding Standards
 - Follow Java naming conventions
@@ -305,8 +282,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
+- GitHub: [Georgiy Ryazanov](https://github.com/gerion88)
+- LinkedIn: [Georgiy Ryazanov](https://www.linkedin.com/in/georgiy-ryazanov-2836453a8/)
 
 ## 🙏 Acknowledgments
 
@@ -321,9 +298,3 @@ If you encounter any issues or have questions:
 - Open an issue on GitHub
 - Check existing issues for solutions
 - Review the documentation
-
----
-
-**⭐ If you find this project useful, please consider giving it a star!**
-
-Made with ❤️ for personal finance management
